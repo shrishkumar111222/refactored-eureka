@@ -21,10 +21,12 @@ export function PlaceholderImage({
   priority?: boolean;
   sizes?: string;
 }) {
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
   return (
     <div className={`relative overflow-hidden bg-cream ${className ?? ""}`}>
       <Image
-        src={`/images/placeholders/${tint}.svg`}
+        src={`${basePath}/images/placeholders/${tint}.svg`}
         alt={alt}
         fill
         priority={priority}
