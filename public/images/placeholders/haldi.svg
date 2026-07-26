@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-hidden="true">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#FFF3B0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFC93C" stop-opacity="0.9"/>
+    </radialGradient>
+    <pattern id="dots" width="60" height="60" patternUnits="userSpaceOnUse">
+      <circle cx="30" cy="30" r="2.5" fill="#C9A227" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="#FFF8ED"/>
+  <rect width="800" height="800" fill="url(#g)"/>
+  <rect width="800" height="800" fill="url(#dots)"/>
+  <circle cx="400" cy="400" r="330" fill="none" stroke="#C9A227" stroke-opacity="0.25" stroke-width="2"/>
+</svg>
