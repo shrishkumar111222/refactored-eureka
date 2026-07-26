@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [claude/utsav-gift-shop-design-obvgcr]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
