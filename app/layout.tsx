@@ -21,7 +21,9 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://example.com"), // {{TODO: confirm with client — production domain}}
+  // This showcase is hosted on GitHub Pages; swap to the client's real
+  // production domain when this goes live under its own name.
+  metadataBase: new URL("https://shrishkumar111222.github.io/refactored-eureka/"),
   title: {
     default: `${business.name} — Gifts & Hampers in ${business.city}`,
     template: `%s — ${business.name}`,
